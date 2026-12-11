@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "simple-lights",
+  "version": "${version}",
+
+  "name": "simple-lights",
+  "description": "",
+  "authors": [],
+  "contact": {},
+
+  "license": "LGPL-3.0",
+  "icon": "assets/icon.png",
+
+  "entrypoints": {
+    "fabric-datagen": ["wtf.blexyel.simpleLights.client.SimpleLightsDataGenerator"],
+    "client": ["wtf.blexyel.simpleLights.client.SimpleLightsClient"],
+    "main": ["wtf.blexyel.simpleLights.SimpleLights"]
+  },
+
+  "mixins": [
+    "simple-lights.mixins.json"
+  ],
+
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}",
+    "modmenu": "*"
+  }
+}
