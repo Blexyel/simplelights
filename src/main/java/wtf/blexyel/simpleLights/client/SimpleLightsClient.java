@@ -40,7 +40,9 @@ public class SimpleLightsClient implements ClientModInitializer {
         client -> {
           if (client.level == null || client.player == null) return;
 
-          if (Flashlight.localOn && !(client.player.getMainHandItem().getItem() instanceof FlashlightItem || client.player.getOffhandItem().getItem() instanceof FlashlightItem)) {
+          if (Flashlight.localOn
+              && !(client.player.getMainHandItem().getItem() instanceof FlashlightItem
+                  || client.player.getOffhandItem().getItem() instanceof FlashlightItem)) {
             Flashlight.localOn = false;
             Flashlight.disable(client.player.getUUID());
           }
